@@ -8,7 +8,7 @@
 ## What languages do you use?
 > Game development: Lua, Luau
 > 
-> Software development: Lua, Java, C++, (~Python)
+> Software development: Lua, Java, C++, Odin, (~Python)
 > 
 > Web development: HTML5, CSS, JS/TS, (~SQL)
 >
