@@ -20,8 +20,7 @@
 > (Also...): Study math, read, challenge myself, run, help people grow
 
 ## Who is your favorite musician?
-> Either Billy Joel or Eminem!
-> Both amazing lyricists and storytellers!
+> Billy Joel
 
 <hr>
 
