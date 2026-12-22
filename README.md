@@ -5,36 +5,23 @@
 >
 > A person who really enjoys solving puzzles, strategizing, and **making things**.
 
-## What languages do you use?
-> Game development: Lua, Luau
+### What languages do you use?
+> Game development: Lua, Luau, Odin
 > 
-> Software development: Lua, Java, C++, Odin, (~Python)
+> Software development: Lua, Java, C++, (~Python)
 > 
 > Web development: HTML5, CSS, JS/TS, (~SQL)
 >
 > Esoteric: BF
 
-## What do you like to do?
-> I really like to sleep and learn and make people feel joy
->
-> (Also...): Study math, read, challenge myself, run, help people grow
+### What do you like to do?
+> Sleep, learn, make things, talk to people, and grow
 
-## Who is your favorite musician?
-> Billy Joel
+### Favorite musician? Favorite Genre?
+> Billy Joel, Rock
 
 <hr>
 
-<!--
-**Bububooo3/Bububooo3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Personal Notes
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- (12/22/2026): Finished and released [GitSync v1-13-1](https://github.com/Dynamo-rblx/Git-Sync-Plugin/releases/tag/v1.13.1), created a [complete documentation site](https://gitsyncdocs.readthedocs.io/en/latest/), created a new [YouTube tutorial](https://www.youtube.com/watch?v=D3xfXaZ1Rks), created a new [DevForum post](https://devforum.roblox.com/t/gitsync-plugin-big-news-for-the-missing-link-between-github-and-roblox-studio/5043371)
